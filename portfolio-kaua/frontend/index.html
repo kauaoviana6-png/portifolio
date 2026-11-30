@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Digital - Kauã Oliveira Viana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container">
+      <h1>Portfólio Digital</h1>
+      <p>Kauã Oliveira Viana • Técnico em Informática (SENAI) & 3º Ano EM (SESI)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="abas-container" id="menu-abas">
+      <button class="aba-btn ativa" onclick="abrirQuemSouEu(this)">1. Quem Sou Eu?</button>
+    </nav>
+
+    <section id="secao-quem-sou-eu" class="card-conteudo">
+      <span class="tag">Seção 1 do POP • Anual</span>
+      <h2>Quem Sou Eu?</h2>
+
+      <div class="grid-info">
+        <div class="info-box">
+          <strong>Nome Completo:</strong>
+          <span>Kauã Oliveira Viana</span>
+        </div>
+        <div class="info-box">
+          <strong>Série / Turma:</strong>
+          <span>3º Ano do Ensino Médio • Turma TEC-040-016</span>
+        </div>
+        <div class="info-box">
+          <strong>Itinerário Formativo:</strong>
+          <span>Técnico em Informática (SENAI) + Formação Geral Básica (SESI)</span>
+        </div>
+      </div>
+
+      <div class="bloco-texto">
+        <h3>Reflexão Pessoal e Objetivos</h3>
+        <p>Meu nome é <strong>Kauã Oliveira Viana</strong>, estou na reta final do curso de <strong>Técnico em Informática</strong> pelo SENAI junto com o Ensino Médio no SESI. Gosto muito do curso e me identifico bastante com a área de tecnologia, principalmente pela possibilidade de criar soluções úteis do zero.</p>
+        <p>Sou uma pessoa <strong>criativa</strong>, o que me ajuda bastante na hora de desenvolver interfaces e pensar em ideias diferentes para os projetos. Além da tecnologia, <strong>gosto muito de esportes</strong>, algo que faz parte da minha rotina e me ensina diariamente sobre disciplina, foco, superação e trabalho em equipe — valores que levo direto para os meus estudos e projetos de programação.</p>
+        <p>Meu objetivo nesta reta final é concluir o curso técnico com excelência, consolidar meus conhecimentos em desenvolvimento Front-End e Back-End e ingressar no mercado de trabalho na área de TI.</p>
+      </div>
+    </section>
+
+    <section id="secao-materia" class="card-conteudo oculto">
+      <div>
+        <span id="mat-instituicao" class="tag"></span>
+        <span id="mat-codigo" class="tag tag-codigo"></span>
+        <h2 id="mat-nome"></h2>
+      </div>
+
+      <div class="item-pop">
+        <h3>2. Fundamentos Teóricos</h3>
+        <p id="mat-fundamentos"></p>
+      </div>
+
+      <div class="item-pop">
+        <h3>3. Participação em Sala de Aula</h3>
+        <div id="box-bimestres" class="bimestres-bar oculto">
+          <button class="bim-btn ativo" onclick="mudarBimestre(1, this)">1º Bimestre</button>
+          <button class="bim-btn" onclick="mudarBimestre(2, this)">2º Bimestre</button>
+          <button class="bim-btn" onclick="mudarBimestre(3, this)">3º Bimestre</button>
+          <button class="bim-btn" onclick="mudarBimestre(4, this)">4º Bimestre</button>
+        </div>
+        <p id="mat-participacao" class="destaque-texto"></p>
+      </div>
+
+      <div class="item-pop">
+        <h3>4. Projetos e Trabalhos Desenvolvidos</h3>
+        <p id="mat-projetos"></p>
+        <div class="janela-evidencia">
+          <div class="barra-janela">
+            <span class="bolinha vermelha"></span>
+            <span class="bolinha amarela"></span>
+            <span class="bolinha verde"></span>
+            <span id="mat-evidencia-titulo" class="titulo-janela"></span>
+          </div>
+          <pre><code id="mat-evidencia-codigo"></code></pre>
+        </div>
+      </div>
+
+      <div class="item-pop">
+        <h3>5. Reflexão Crítica</h3>
+        <p id="mat-reflexao"></p>
+      </div>
+
+      <div class="item-pop">
+        <h3>6. Conexões Interdisciplinares</h3>
+        <p id="mat-conexoes"></p>
+      </div>
+
+      <div class="item-pop">
+        <h3>7. Aprendizados da Escola para a Vida</h3>
+        <p id="mat-vida"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Portfólio Digital • Kauã Oliveira Viana • SESI / SENAI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
